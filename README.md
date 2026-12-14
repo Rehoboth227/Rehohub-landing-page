@@ -1,5 +1,7 @@
 # Rehohub — Brand Landing Page
 
+_Last updated: 14 December 2026, 11:03 WAT_
+
 A static, responsive landing site for **Rehohub**, built from the Rehohub Brand Guidelines.
 
 ## Structure
